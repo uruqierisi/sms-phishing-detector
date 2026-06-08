@@ -1,0 +1,31 @@
+PHISHING DETECTOR — MODEL COMPARISON
+============================================================
+
+Model: MultinomialNB
+----------------------------------------
+              precision    recall  f1-score   support
+
+         ham       0.98      0.99      0.99       973
+        spam       0.94      0.91      0.92       161
+
+    accuracy                           0.98      1134
+   macro avg       0.96      0.95      0.95      1134
+weighted avg       0.98      0.98      0.98      1134
+Accuracy : 0.9780
+Recall   : 0.9068
+
+Model: LogisticRegression
+----------------------------------------
+              precision    recall  f1-score   support
+
+         ham       0.99      0.99      0.99       973
+        spam       0.94      0.94      0.94       161
+
+    accuracy                           0.98      1134
+   macro avg       0.97      0.97      0.97      1134
+weighted avg       0.98      0.98      0.98      1134
+Accuracy : 0.9841
+Recall   : 0.9441
+
+============================================================
+Best model (by spam recall): LogisticRegression
